@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: yalongwastaken/git-koi@7305e9b1fadee6f43d3b4fa543a25d4cde79856e #v1.0.2
+      - uses: yalongwastaken/git-koi@82da0b7a5264df01db40e462073ab09d1b254575 #v1.1.1
         with:
           body: black
           output-dir: koi
